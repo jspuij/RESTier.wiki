@@ -4,3 +4,4 @@
   * Remove ServiceProvider.
 * Fix ConventionModelBuilder
 * Remove regions.
+* Remove the QueryHandler and SubmitHandler from ApiBase.
