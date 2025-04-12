@@ -6,3 +6,7 @@
 * Remove regions.
 * Remove the QueryHandler and SubmitHandler from ApiBase.
 * ~~Remove the PropertyBag nonsense~~
+* Remove ASP.NET projects.
+* Move content of shared projects to AspNetCore projects.
+* Remove reference to Ben's unmaintained libraries
+* Migratie Breakdance stuff / unuse to remove dependency on brakedance and make test projects more stand alone.
