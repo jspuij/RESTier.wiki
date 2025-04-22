@@ -1,12 +1,13 @@
 * Remove Dependency on netstandard, old Entity framework.
 * Rethink the DI stuff
   * ~~Remove ContainerBuilder~~
-  * Remove ServiceProvider.
+  * ~~Remove ServiceProvider~~.
 * Fix ConventionModelBuilder
-* Remove regions.
+* ~~Remove regions~~.
 * Remove the QueryHandler and SubmitHandler from ApiBase.
 * ~~Remove the PropertyBag nonsense~~
-* Remove ASP.NET projects.
-* Move content of shared projects to AspNetCore projects.
-* Remove reference to Ben's unmaintained libraries
-* Migratie Breakdance stuff / unuse to remove dependency on brakedance and make test projects more stand alone.
+* ~~Remove ASP.NET projects~~.
+* ~~Move content of shared projects to AspNetCore projects.~~
+* ~~Remove reference to Ben's unmaintained libraries~~
+* Migrate Breakdance stuff / unuse to remove dependency on brakedance and make test projects more stand alone.
+* ~~Make the project more extensible by implementing a decent chain of responsibility pattern with interfaces~~.
