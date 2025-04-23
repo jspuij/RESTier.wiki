@@ -11,3 +11,5 @@
 * ~~Remove reference to Ben's unmaintained libraries~~
 * Migrate Breakdance stuff / unuse to remove dependency on brakedance and make test projects more stand alone.
 * ~~Make the project more extensible by implementing a decent chain of responsibility pattern with interfaces~~.
+* Fix validation to work with other methods of validation.
+* Expand authorization with more context on the Can* Methods.
