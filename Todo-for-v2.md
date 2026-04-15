@@ -19,3 +19,4 @@ I suspect the batch handler is incorrect in two ways:
 * It does not allow to mix / delegate Restier / non restier Batch operations (e.g. to custom Odata controllers)
 * Operations are not handled by Restier at all it seems.
 * Concurrency together with references does not work.
+* https://www.odata.org/documentation/odata-version-2-0/batch-processing/ Exceptions not OK
